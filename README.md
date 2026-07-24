@@ -2,7 +2,7 @@
 
 A project management app built with React and Zustand — create and organize projects and manage tasks within them.
 
-🔗 **Live demo:** https://management-app-geey.vercel.app/
+
 
 ## Tech stack
 
