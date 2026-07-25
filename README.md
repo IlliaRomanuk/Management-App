@@ -18,6 +18,10 @@ A project management app built with React and Zustand — create and organize pr
 - **TailwindCSS** — styling
 - **gh-pages** — deployment to GitHub Pages
 
+## Live Demo
+
+🔗 https://illiaromanuk.github.io/Management-App/
+
 ## Features
 
 <!-- ✏️ Adjust this list to match what the app actually does -->
